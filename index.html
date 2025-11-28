@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notupad</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="my style/style.css" />
+
+    <!-- Remix Icon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="shortcut icon"
+      href="assets/Notupad Logo.png"
+      type="image/x-icon"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg py-2 custom-navbar justify-content-center"
+    >
+      <div
+        class="collapse navbar-collapse justify-content-center mt-4"
+        id="customNav"
+      >
+        <ul class="navbar-nav custom-nav-pill">
+          <li class="nav-item"><a class="nav-link">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link">Why</a></li>
+          <li class="nav-item"><a class="nav-link">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link">Feature</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="row">
+          <div class="col">
+            <h1 class="title">
+              Catatan Berantakan?<br />Rapihin di Notupad Aja!
+            </h1>
+            <p class="description">
+              Catatan Belajar dan Money Tracker di dalam satu Platform
+            </p>
+
+            <div class="d-flex justify-content-center mt-4">
+              <button
+                id="btn-hero"
+                class="btn btn-hero"
+                onclick="openOnboarding()"
+              >
+                Cobain Sekarang
+                <img
+                  src="assets/bx-right-arrow-circle.svg"
+                  alt=""
+                  style="width: 1rem"
+                />
+              </button>
+            </div>
+
+            <div class="marquee">
+              <div class="marquee-text mt-5">
+                <div class="marquee-text-track rotate">
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p>Notupad</p>
+
+                  <p aria-hidden="true">Notupad</p>
+
+                  <p aria-hidden="true">Notupad</p>
+                </div>
+              </div>
+
+              <!-- Marquee 2 -->
+
+              <div class="marquee-text mt-1">
+                <div class="marquee-text-track rotate">
+                  <div class="second-track">
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p>Notupad</p>
+
+                    <p aria-hidden="true">Notupad</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Card Features -->
+    <section class="card-feature">
+      <div class="container content-area my-5">
+        <div class="text-center mb-5">
+          <h1 class="display-5 fw-bold text-dark">Kenapa NotuPad</h1>
+          <p class="lead text-dark">
+            Biar semua lebih teratur dan ga chaos. Catatan cepat dan simpel.
+          </p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4 justify-content-center">
+          <!-- Card 1 -->
+          <div class="col">
+            <div class="card custom-card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <img
+                    src="assets/fluent_brain-sparkle-20-filled.png"
+                    alt="icon"
+                  />
+                  Backup buat otakmu
+                </h5>
+                <hr class="dotted" />
+                <p class="card-text">
+                  Karena memori manusia cuma kuat 3 detik… sisanya? Serahin ke
+                  NotuPad.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col">
+            <div class="card custom-card miring">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <img
+                    src="assets/fluent_shield-checkmark-24-filled.svg"
+                    alt="icon"
+                  />
+                  Anti hilang-hilangan
+                </h5>
+                <hr class="dotted" />
+                <p class="card-text">
+                  Catatan gak bakal hilang. Semua aman dan tersimpan rapi.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col">
+            <div class="card custom-card">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <img src="assets/Vector.png" alt="icon" /> Ide dadakan? Aman.
+                </h5>
+                <hr class="dotted" />
+                <p class="card-text">
+                  Tulis cepat sebelum lupa. NotuPad selalu siap dipakai.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col">
+            <div class="card custom-card border-dikit">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <img src="assets/Vector (1).png" alt="icon" />
+                  Tampilan Produktif
+                </h5>
+                <hr class="dotted" />
+                <p class="card-text">
+                  Tampilan aesthetic bikin catatan biasa jadi keliatan
+                  produktif.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container text-center">
+        <h2 class="title">Hidup Rapi, Kata Mereka</h2>
+        <p class="description">Kata orang-orang setelah pakai NotuPad</p>
+      </div>
+
+      <div class="row mt-5">
+        <div class="testimoni">
+          <!-- Repeatable User Card -->
+          <div class="user-group">
+            <div class="user">
+              <img src="assets/User 1.png" alt="User" />
+              <h6>Lupi, Student</h6>
+              <p>
+                NotuPad itu kecil, sederhana, tapi selalu ada pas aku butuh.
+              </p>
+            </div>
+            <div class="user">
+              <img src="assets/User 2.png" alt="User" />
+              <h6>Lupi, Student</h6>
+              <p>
+                NotuPad itu kecil, sederhana, tapi selalu ada pas aku butuh.
+              </p>
+            </div>
+            <div class="user">
+              <img src="assets/User 1.png" alt="User" />
+              <h6>Lupi, Student</h6>
+              <p>
+                NotuPad itu kecil, sederhana, tapi selalu ada pas aku butuh.
+              </p>
+            </div>
+            <div class="user">
+              <img src="assets/User 2.png" alt="User" />
+              <h6>Lupi, Student</h6>
+              <p>
+                NotuPad itu kecil, sederhana, tapi selalu ada pas aku butuh.
+              </p>
+            </div>
+            <div class="user">
+              <img src="assets/User 1.png" alt="User" />
+              <h6>Lupi, Student</h6>
+              <p>
+                NotuPad itu kecil, sederhana, tapi selalu ada pas aku butuh.
+              </p>
+            </div>
+            <div class="user">
+              <img src="assets/User 2.png" alt="User" />
+              <h6>Lupi, Student</h6>
+              <p>
+                NotuPad itu kecil, sederhana, tapi selalu ada pas aku butuh.
+              </p>
+            </div>
+            <div class="user">
+              <img src="assets/User 1.png" alt="User" />
+              <h6>Lupi, Student</h6>
+              <p>
+                NotuPad itu kecil, sederhana, tapi selalu ada pas aku butuh.
+              </p>
+            </div>
+            <div class="user">
+              <img src="assets/User 2.png" alt="User" />
+              <h6>Lupi, Student</h6>
+              <p>
+                NotuPad itu kecil, sederhana, tapi selalu ada pas aku butuh.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="overview-section py-5">
+      <div class="container" data-tilt>
+        <div class="overview-content d-flex align-items-center gap-5 p-4">
+          <div class="oc-left col-5">
+            <img src="assets/cork-board.png" alt="board" />
+          </div>
+
+          <div class="oc-right col-7">
+            <div class="oc-title">
+              <h6>Catatanmu, Aturannya Kamu</h6>
+              <h3>
+                Buat catatan dan tracker <br />pribadi dengan praktis <br />di
+                NotuPad.
+              </h3>
+              <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h4>
+            </div>
+
+            <div class="overview-features">
+              <div class="oc-item">
+                <i class="ri-list-check-3"></i><span>To-Do</span>
+              </div>
+              <div class="oc-item">
+                <i class="ri-wallet-3-fill"></i><span>Money Tracker</span>
+              </div>
+              <div class="oc-item">
+                <i class="ri-booklet-fill"></i><span>Study Log</span>
+              </div>
+              <div class="oc-item">
+                <i class="ri-alarm-line"></i><span>Pomodoro</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="hero-wrapper text-center">
+        <div class="hero-card">
+          <h2 class="fw-bold">Ada ide keren?<br />Saatnya bikin nyata!</h2>
+
+          <div class="d-flex justify-content-center gap-3 mt-4">
+            <a href="#" class="social-icon"
+              ><i class="ri-instagram-line"></i
+            ></a>
+            <a href="#" class="social-icon"><i class="ri-youtube-line"></i></a>
+            <a href="#" class="social-icon"><i class="ri-linkedin-fill"></i></a>
+          </div>
+
+          <div class="footer-text mt-3">
+            Made with ❤️ by <strong>Tim Kita</strong>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal Onboarding -->
+    <div class="modal-onboarding" id="modalOnboarding">
+      <div class="container onboarding-content">
+        <img src="/assets/Book.png" alt="" />
+        <h4>Kenalan Dulu Yuk!</h4>
+        <p>Tulis nama kamu di bawah biar NotuPad tau siapa kamu.</p>
+
+        <!-- Judul -->
+        <div class="form-group">
+          <input
+            type="text"
+            id="inputNama"
+            placeholder="Tulis nama kamu disini"
+          />
+        </div>
+
+        <!-- Tombol -->
+        <div class="button-group">
+          <button onclick="cekInput()">
+            <a href="notupad.html">Lanjut</a>
+          </button>
+        </div>
+        <span onclick="closeOnboarding()">Tutup</span>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JS/ui.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+    <script>
+      VanillaTilt.init(document.querySelectorAll("[data-tilt]"), {
+        max: 0,
+        speed: 50,
+        scale: 1,
+        glare: true,
+        "max-glare": 0.1,
+      });
+    </script>
+  </body>
+</html>
